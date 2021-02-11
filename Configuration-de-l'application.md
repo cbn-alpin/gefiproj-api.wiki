@@ -46,3 +46,19 @@ Le fichier concerné est `google-credentials.json`. Ce fichier est généré à 
 * **GS_TOKEN_URI**
 * **GS_AUTH_PROVIDER**
 * **GS_CLIENT**
+
+Le fichier téléchargé depuis [Google API](https://console.developers.google.com/apis/api/sheets.googleapis.com/overview?project=gefiproj-dev) a le format suivant:
+```json
+{
+  "type": "service_account",
+  "project_id": "cxxxxxxxxx08",
+  "private_key_id": "6xxxxxxxxxxxxxxxxxc2f5e336xxxxxxxxxf5xx29",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIxxxxxxxxxxx",
+  "client_email": "xx.iam.gserviceaccount.com",
+  "client_id": "10xxxxxxxxxxxxxxxxxx8",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/xx.iam.gserviceaccount.com"
+}
+``` 
