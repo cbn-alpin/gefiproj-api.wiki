@@ -5,40 +5,42 @@ Pour lancer l'application il est nécessaire de configurer des variables d'envir
 Le fichier concerné est `config.yml`. Il est créé à partir des variables suivantes:
 la chaine de connexion à la base de données est de cette forme `postgresql://user:password@host:port/db_name`
 
-Variables pour la production:
+
+🔐️ Variables d'authentification:
+* **JWT_EXPIRES_IN**: Durée de validité des tokens d'accès en nombre de secondes
+* **JWT_SECRET**: Clé de chiffrement de pour la signature des tokens d'accès: peut être n'importe quelle chaine de caractère mais doit rester secrète
+* **JWT_TEST_TOKEN**: Token de test. Il est utilisé pour lancer les tests sur les ressources qui une authentification nécessitent
+
+🚀️ Variables pour la production:
 * **DATABASE_PROD_IP**: Adresse de la base de données: `host` dans la chaine de connexion
 * **DATABASE_PROD_NAME**: Nom de la base de données: `db_name` dans la chaine de connexion
 * **DATABASE_PROD_USER**: Nom d'utilisateur de la base de données: `user` dans la chaine de connexion
 * **DATABASE_PROD_PASSWORD**: Mot de passe de la base de données: `password` dans la chaine de connexion
 * **DATABASE_PROD_PORT**: Port de connexion à la base de données: `port` dans la chaine de connexion
 
-Variables pour le développement:
-* DATABASE_DEV_IP
-* DATABASE_DEV_NAME
-* DATABASE_DEV_USER
-* DATABASE_DEV_PASSWORD
-* DATABASE_DEV_PORT
+🛠️ Variables pour le développement: ces variables ont les même rôles que celles définies plus haut mais cette fois pour l'environnement de développement
+* _DATABASE_DEV_IP_
+* _DATABASE_DEV_NAME_
+* _DATABASE_DEV_USER_
+* _DATABASE_DEV_PASSWORD_
+* _DATABASE_DEV_PORT_
 
-Variables pour les tests:
-* DATABASE_TEST_IP
-* DATABASE_TEST_NAME
-* DATABASE_TEST_USER
-* DATABASE_TEST_PASSWORD
-* DATABASE_TEST_PORT
-
-* JWT_EXPIRES_IN
-* JWT_SECRET
-* JWT_TEST_TOKEN
+☢️ Variables pour les tests: ces variables ont les même rôles que celles définies plus haut mais cette fois pour l'environnement de test
+* _DATABASE_TEST_IP_
+* _DATABASE_TEST_NAME_
+* _DATABASE_TEST_USER_
+* _DATABASE_TEST_PASSWORD_
+* _DATABASE_TEST_PORT_
 
 ***
 
 ## Configuration Google API
-Le fichier concerné est `google-credentials.json`. Ce fichier est généré à partir des variables suivantes:
-* **GS_TYPE**: l'application utilise le type de compte `service_account`
-* **GS_PROJECT_ID**: Identifiant du projet configuré sur Google  link
-* **GS_PRIVATE_KEY_ID**: Identifiant de la clé privée
+Le fichier concerné est `google-credentials.json`. Ce fichier est généré à partir des variables suivantes et utilise les variables du fichier de configuration qui est généré par [Google API](https://console.developers.google.com/apis/api/sheets.googleapis.com/overview?project=gefiproj-dev) à création du service:
+* **GS_TYPE**
+* **GS_PROJECT_ID**
+* **GS_PRIVATE_KEY_ID**
 * **GS_PRIVATE_KEY**
-* **GS_CLIENT_EMAIL**:
+* **GS_CLIENT_EMAIL**
 * **GS_CLIENT_ID**
 * **GS_AUTH_URI**
 * **GS_TOKEN_URI**
